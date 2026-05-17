@@ -1,0 +1,120 @@
+.page {
+  padding: 1.25rem;
+  max-width: 600px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+}
+
+.header h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+}
+
+.addBtn {
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.form {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.form input {
+  flex: 1;
+  padding: 0.625rem 0.875rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+}
+
+.form input:focus { border-color: #16a34a; }
+
+.form button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.625rem 1rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.form button:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.item {
+  display: flex;
+  align-items: center;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  overflow: hidden;
+}
+
+.listName {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.125rem;
+  background: transparent;
+  border: none;
+  text-align: left;
+  font-size: 1rem;
+  font-weight: 500;
+  color: #111827;
+  cursor: pointer;
+}
+
+.listName:hover { background: #f9fafb; }
+
+.arrow {
+  color: #9ca3af;
+  font-size: 1.25rem;
+}
+
+.archiveBtn {
+  background: transparent;
+  border: none;
+  border-left: 1px solid #e5e7eb;
+  padding: 1rem 0.875rem;
+  color: #9ca3af;
+  font-size: 1.25rem;
+  cursor: pointer;
+  line-height: 1;
+}
+
+.archiveBtn:hover { background: #fef2f2; color: #ef4444; }
+
+.empty {
+  color: #6b7280;
+  font-size: 0.9375rem;
+  text-align: center;
+  margin-top: 3rem;
+}

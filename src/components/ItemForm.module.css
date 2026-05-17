@@ -1,0 +1,262 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* Barcode scan */
+.scanBtn {
+  width: 100%;
+  padding: 0.75rem;
+  background: #f0fdf4;
+  border: 1.5px dashed #16a34a;
+  border-radius: 0.5rem;
+  color: #16a34a;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-align: center;
+}
+
+.scanBtn:disabled { opacity: 0.6; cursor: not-allowed; }
+
+.scanHint {
+  font-size: 0.8125rem;
+  color: #6b7280;
+  background: #f9fafb;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.625rem;
+  margin-top: -0.75rem;
+}
+
+/* Image preview */
+.imagePreview {
+  position: relative;
+  width: 5rem;
+  height: 5rem;
+  border-radius: 0.5rem;
+  overflow: hidden;
+  border: 1px solid #e5e7eb;
+}
+
+.imagePreview img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: #f9fafb;
+}
+
+.removeImage {
+  position: absolute;
+  top: 0.125rem;
+  right: 0.125rem;
+  background: rgba(0,0,0,0.5);
+  border: none;
+  color: white;
+  border-radius: 50%;
+  width: 1.25rem;
+  height: 1.25rem;
+  font-size: 0.6875rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  line-height: 1;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.375rem;
+}
+
+.field label {
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.field input[type="text"],
+.field textarea,
+.select {
+  padding: 0.625rem 0.875rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  font-size: 1rem;
+  outline: none;
+  background: white;
+  width: 100%;
+  font-family: inherit;
+}
+
+.field input:focus,
+.field textarea:focus,
+.select:focus {
+  border-color: #16a34a;
+}
+
+.field textarea {
+  resize: vertical;
+}
+
+/* Priority toggle */
+.priorities {
+  display: flex;
+  gap: 0.375rem;
+}
+
+.priBtn {
+  flex: 1;
+  padding: 0.5rem 0.25rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background: white;
+  color: #6b7280;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: center;
+}
+
+.priActive {
+  border-color: #16a34a;
+  background: #f0fdf4;
+  color: #16a34a;
+  font-weight: 700;
+}
+
+/* Category / store row */
+.row {
+  display: flex;
+  gap: 0.5rem;
+  align-items: center;
+}
+
+.row .select { flex: 1; }
+
+.inlineAdd {
+  background: transparent;
+  border: 1px solid #d1d5db;
+  color: #6b7280;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.625rem;
+  font-size: 0.8125rem;
+  cursor: pointer;
+  white-space: nowrap;
+  margin-top: 0.25rem;
+  width: fit-content;
+}
+
+.inlineAdd:hover { border-color: #16a34a; color: #16a34a; }
+
+.inlineForm {
+  display: flex;
+  gap: 0.375rem;
+  margin-top: 0.375rem;
+  flex-wrap: wrap;
+}
+
+.inlineForm input {
+  flex: 1;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.375rem;
+  font-size: 0.9rem;
+  outline: none;
+  min-width: 0;
+}
+
+.inlineForm input:focus { border-color: #16a34a; }
+
+.emojiInput { max-width: 5rem !important; }
+
+.inlineForm button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 0.375rem;
+  padding: 0.5rem 0.875rem;
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Stores */
+.hint {
+  font-size: 0.875rem;
+  color: #9ca3af;
+}
+
+.storeRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.375rem 0;
+}
+
+.storeCheck {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.9375rem;
+  color: #111827;
+  cursor: pointer;
+  text-transform: none;
+  letter-spacing: 0;
+  font-weight: 400;
+}
+
+.storeCheck input[type="checkbox"] {
+  width: 1.125rem;
+  height: 1.125rem;
+  accent-color: #16a34a;
+}
+
+.prefBtn {
+  background: transparent;
+  border: none;
+  color: #d1d5db;
+  font-size: 1.125rem;
+  cursor: pointer;
+  padding: 0.125rem 0.25rem;
+  line-height: 1;
+}
+
+.prefActive { color: #f59e0b; }
+
+/* Actions */
+.actions {
+  display: flex;
+  gap: 0.75rem;
+  padding-top: 0.5rem;
+  border-top: 1px solid #f3f4f6;
+}
+
+.cancelBtn {
+  flex: 1;
+  background: white;
+  border: 1px solid #d1d5db;
+  color: #374151;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actions button[type="submit"] {
+  flex: 1;
+  background: #16a34a;
+  color: white;
+  border: none;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.actions button:disabled { opacity: 0.6; cursor: not-allowed; }
